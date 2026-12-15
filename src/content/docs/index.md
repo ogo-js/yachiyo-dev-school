@@ -119,7 +119,7 @@ description: 開発の道具の使い方から、画面とAPIとデータベー�
 
 | No | レッスン | できるようになること |
 | --- | --- | --- |
-| A‑1 | [Claude Code と話す](appendix-claude/basics/) | セッション・トークン・コンテキストの考え方が分かり、話の流れを整理できる |
+| A‑1 | [Claude Code と話す](appendix-claude/basics/) | セッション・トークン・コンテキストの考え方が分かり、話の流れを整理できる。モデルと考える深さを選べる |
 | A‑2 | [指示を置いておく](appendix-claude/instructions/) | CLAUDE.md と rule に、毎回伝えたいことを書いておける |
 | A‑3 | [道具を足す](appendix-claude/skills/) | skill を作って、決まった手順を名前で呼べる |
 | A‑4 | [作業を分ける](appendix-claude/parallel/) | 作業を引き継ぎ、サブエージェントにその場で任せ、セッションどうしで役割を分けられる |
