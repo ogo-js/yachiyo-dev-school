@@ -24,16 +24,10 @@ sudo apt install gh
 gh auth login
 ```
 
-あとは、そのリポジトリのフォルダで動かした Claude Code で、プルリクエストの番号を付けて打ちます。番号は、プルリクエストの URL の最後の数字です。
+あとはプルリクエストの URL を渡して頼みます。
 
 ```text
-/code-review 1
-```
-
-見てほしい点が決まっているときは、普通の言葉で頼みます。
-
-```text
-https://github.com/yachiyo/business-app/pull/1 の SQL の書き方をレビューして。
+https://github.com/yachiyo/business-app/pull/1 これをレビューして。
 指摘はサブエージェントに検証させて、確かな指摘だけを残して。
 ```
 
